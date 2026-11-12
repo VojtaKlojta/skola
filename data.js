@@ -63,11 +63,12 @@ const LESSONS = {
   "p08": { date: "22. 10.", title: "Cauchy-Riemannovy podmínky a grafy komplexních funkcí", min: 72, topics: "Kdy má komplexní funkce derivaci" },
   "p09": { date: "29. 10.", title: "Komplexní zobrazení a integrace", min: 77, topics: "Zachování úhlů, křivkový integrál a Cauchyho vzorec" },
   "p10": { date: "5. 11.",  title: "Komplexní integrály", min: 86, topics: "Cauchyho vzorec a reálné integrály přes konturu" },
+  "p11": { date: "12. 11.", title: "Taylorovy řady holomorfních funkcí", min: 57, topics: "Třetí Cauchyho vzorec, Taylorova řada a logaritmus" },
 };
 
 // Sekce podle probraných témat, od nejnovějšího po nejstarší.
 const SECTIONS = [
-  { title: "Komplexní analýza", note: "teď běží", lessons: ["p10", "p09", "p08", "p07", "p06"] },
+  { title: "Komplexní analýza", note: "teď běží", lessons: ["p11", "p10", "p09", "p08", "p07", "p06"] },
   { title: "Integrály v rovině", lessons: ["p05", "p04", "p02"] },
   { title: "Navázání na léto", lessons: ["p03", "p01"] },
   { title: "Variační počet", lessons: ["17", "16", "15", "14"] },
