@@ -64,11 +64,12 @@ const LESSONS = {
   "p09": { date: "29. 10.", title: "Komplexní zobrazení a integrace", min: 77, topics: "Zachování úhlů, křivkový integrál a Cauchyho vzorec" },
   "p10": { date: "5. 11.",  title: "Komplexní integrály", min: 86, topics: "Cauchyho vzorec a reálné integrály přes konturu" },
   "p11": { date: "12. 11.", title: "Taylorovy řady holomorfních funkcí", min: 57, topics: "Třetí Cauchyho vzorec, Taylorova řada a logaritmus" },
+  "p12": { date: "19. 11.", title: "Zrychlování konvergence", min: 64, topics: "Leibnizova řada, rychlejší řada pro π a diferenciální rovnice" },
 };
 
 // Sekce podle probraných témat, od nejnovějšího po nejstarší.
 const SECTIONS = [
-  { title: "Komplexní analýza", note: "teď běží", lessons: ["p11", "p10", "p09", "p08", "p07", "p06"] },
+  { title: "Komplexní analýza", note: "teď běží", lessons: ["p12", "p11", "p10", "p09", "p08", "p07", "p06"] },
   { title: "Integrály v rovině", lessons: ["p05", "p04", "p02"] },
   { title: "Navázání na léto", lessons: ["p03", "p01"] },
   { title: "Variační počet", lessons: ["17", "16", "15", "14"] },
@@ -85,6 +86,7 @@ const SECTIONS = [
 // hraje stránka lokální media/ukazky/<file>.mp4 (třeba kandidát ke schválení). Náhled je vždy lokální .jpg.
 // Kde je file null, ukázka se teprve vybírá. Náhradníci a časy: UKAZKY.md.
 const PREVIEWS = {
+  "p12": { file: "p12-rychle-pi", title: "Pí, které konverguje rychle", len: "1:16", vimeo: "1248474118", h: "3b4f9de29e" },
   "p10": { file: "p10-hranice-urci-vse", title: "Hranice určí celou funkci", len: "0:56", vimeo: "1243963385", h: "89a8552061" },
   "p09": { file: "p09-uhly-zustavaji", title: "Úhly, které funkce nezmění", len: "1:12", vimeo: "1241340304", h: "523435ba34" },
   "p07": { file: "p07-sinus-rovna-dvema", title: "Kdy se sinus rovná dvěma", len: "0:56", vimeo: "1238593754", h: "e116c1ecc8" },
