@@ -65,11 +65,12 @@ const LESSONS = {
   "p10": { date: "5. 11.",  title: "Komplexní integrály", min: 86, topics: "Cauchyho vzorec a reálné integrály přes konturu" },
   "p11": { date: "12. 11.", title: "Taylorovy řady holomorfních funkcí", min: 57, topics: "Třetí Cauchyho vzorec, Taylorova řada a logaritmus" },
   "p12": { date: "19. 11.", title: "Zrychlování konvergence", min: 64, topics: "Leibnizova řada, rychlejší řada pro π a diferenciální rovnice" },
+  "p13": { date: "26. 11.", title: "Základní věta algebry", min: 61, topics: "Liouvillova věta, kořeny polynomů a 22/7 proti π" },
 };
 
 // Sekce podle probraných témat, od nejnovějšího po nejstarší.
 const SECTIONS = [
-  { title: "Komplexní analýza", note: "teď běží", lessons: ["p12", "p11", "p10", "p09", "p08", "p07", "p06"] },
+  { title: "Komplexní analýza", note: "teď běží", lessons: ["p13", "p12", "p11", "p10", "p09", "p08", "p07", "p06"] },
   { title: "Integrály v rovině", lessons: ["p05", "p04", "p02"] },
   { title: "Navázání na léto", lessons: ["p03", "p01"] },
   { title: "Variační počet", lessons: ["17", "16", "15", "14"] },
