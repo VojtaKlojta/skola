@@ -67,11 +67,12 @@ const LESSONS = {
   "p12": { date: "19. 11.", title: "Zrychlování konvergence", min: 64, topics: "Leibnizova řada, rychlejší řada pro π a diferenciální rovnice" },
   "p13": { date: "26. 11.", title: "Základní věta algebry", min: 61, topics: "Liouvillova věta, kořeny polynomů a 22/7 proti π" },
   "p14": { date: "3. 12.", title: "Analytické rozšíření", min: 81, topics: "Věta o jednoznačnosti, funkce gamma a zeta" },
+  "p15": { date: "10. 12.", title: "Laurentovy řady", min: 75, topics: "Řady se zápornými mocninami, singularity a reziduum" },
 };
 
 // Sekce podle probraných témat, od nejnovějšího po nejstarší.
 const SECTIONS = [
-  { title: "Komplexní analýza", note: "teď běží", lessons: ["p14", "p13", "p12", "p11", "p10", "p09", "p08", "p07", "p06"] },
+  { title: "Komplexní analýza", note: "teď běží", lessons: ["p15", "p14", "p13", "p12", "p11", "p10", "p09", "p08", "p07", "p06"] },
   { title: "Integrály v rovině", lessons: ["p05", "p04", "p02"] },
   { title: "Navázání na léto", lessons: ["p03", "p01"] },
   { title: "Variační počet", lessons: ["17", "16", "15", "14"] },
